@@ -1,0 +1,13 @@
+schema: spec-driven
+
+context: |
+  Project: lute-rules — internal rules configuration platform
+  Principle: data and processing colocated — rule assets on platform; business facts executed in business JVM
+  Build: Gradle multi-module, Kotlin DSL
+  Backend: Spring Boot 4 + Kotlin + Kogito
+  Frontend: Vue 3 + Naive UI (Vite)
+  Modules: lute-rules-core, lute-rules-client, lute-rules-spring-boot-starter,
+           lute-rules-web (web-api + web-ui)
+  Platform: rule admin, publish to Nexus + DB, test-bench execute only
+  Business: starter loads rule packages from Nexus only — no platform DB, no production remote execute
+  Deploy: Docker Compose; Nexus Maven coordinates
